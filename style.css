@@ -1,0 +1,232 @@
+/* Colores cálidos y tipografía legible para una lectura cómoda. */
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 100%;
+  line-height: 1.6;
+  color: #382719;
+  background-color: #f7f1e5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 18rem;
+}
+
+.cabecera {
+  padding: 2.5rem 1.25rem 2rem;
+  text-align: center;
+  color: #fffaf0;
+  background-color: #5b3925;
+}
+
+.sobretitulo {
+  margin: 0 0 0.35rem;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1,
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.25;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 3.25rem);
+}
+
+.introduccion {
+  max-width: 42rem;
+  margin: 0.8rem auto 0;
+  font-size: 1.1rem;
+}
+
+.barra-accesibilidad {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 1rem;
+  border-bottom: 1px solid #c9b99f;
+  background-color: #eee3cf;
+}
+
+.etiqueta-accesibilidad {
+  margin-right: 0.35rem;
+  font-weight: 700;
+}
+
+button {
+  min-height: 2.75rem;
+  padding: 0.55rem 0.85rem;
+  border: 2px solid #5b3925;
+  border-radius: 0.35rem;
+  color: #382719;
+  background-color: #fffaf0;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e4d3b8;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #125a9c;
+  outline-offset: 3px;
+}
+
+main {
+  width: min(100% - 2rem, 52rem);
+  margin: 2rem auto;
+}
+
+.panel-analisis {
+  padding: clamp(1.1rem, 4vw, 2rem);
+  border: 1px solid #c9b99f;
+  border-radius: 0.6rem;
+  background-color: #fffaf0;
+  box-shadow: 0 0.25rem 0.8rem rgb(56 39 25 / 8%);
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.7rem;
+}
+
+.estado {
+  min-height: 1.6em;
+  font-weight: 700;
+}
+
+.tabla-contenedor {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+caption {
+  padding: 0.7rem 0;
+  font-weight: 700;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 0.7rem 0.8rem;
+  border: 1px solid #c9b99f;
+}
+
+thead {
+  color: #fffaf0;
+  background-color: #5b3925;
+}
+
+tbody th {
+  font-weight: 600;
+}
+
+tbody td {
+  width: 8rem;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f3ead9;
+}
+
+.fuente {
+  padding: 1rem 1.25rem 2rem;
+  color: #493422;
+  text-align: center;
+}
+
+.fuente p {
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.enlace-salto {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 1;
+  padding: 0.6rem;
+  transform: translateY(-160%);
+  color: #fff;
+  background-color: #222;
+}
+
+.enlace-salto:focus {
+  transform: translateY(0);
+}
+
+.alto-contraste {
+  color: #000;
+  background-color: #fff;
+}
+
+.alto-contraste .cabecera,
+.alto-contraste thead {
+  color: #fff;
+  background-color: #000;
+}
+
+.alto-contraste .barra-accesibilidad,
+.alto-contraste .panel-analisis,
+.alto-contraste button,
+.alto-contraste tbody tr:nth-child(even) {
+  color: #000;
+  background-color: #fff;
+}
+
+.alto-contraste .panel-analisis,
+.alto-contraste th,
+.alto-contraste td,
+.alto-contraste .barra-accesibilidad {
+  border-color: #000;
+}
+
+.alto-contraste .fuente {
+  color: #000;
+}
+
+.alto-contraste button {
+  border-color: #000;
+}
+
+.alto-contraste button:focus-visible,
+.alto-contraste a:focus-visible {
+  outline-color: #d00000;
+}
+
+@media (max-width: 36rem) {
+  .barra-accesibilidad {
+    gap: 0.5rem;
+  }
+
+  .etiqueta-accesibilidad {
+    flex-basis: 100%;
+    text-align: center;
+  }
+
+  th,
+  td {
+    padding: 0.6rem 0.5rem;
+  }
+}

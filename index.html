@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Análisis automático de palabras, letras y menciones literales de personajes del Lazarillo de Tormes.">
+  <title>Análisis del Lazarillo de Tormes</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="enlace-salto" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="cabecera">
+    <p class="sobretitulo">Lectura y análisis textual</p>
+    <h1>Lazarillo de Tormes</h1>
+    <p class="introduccion">Un recuento automático de palabras, letras y menciones literales en la obra.</p>
+  </header>
+
+  <nav class="barra-accesibilidad" aria-label="Opciones de accesibilidad">
+    <span class="etiqueta-accesibilidad">Accesibilidad</span>
+    <button id="reducir-texto" type="button" aria-label="Reducir el tamaño del texto">A−</button>
+    <button id="aumentar-texto" type="button" aria-label="Aumentar el tamaño del texto">A+</button>
+    <button id="alternar-contraste" type="button" aria-pressed="false">Alto contraste</button>
+    <button id="restablecer" type="button">Restablecer</button>
+  </nav>
+
+  <main id="contenido">
+    <section class="panel-analisis" aria-labelledby="titulo-analisis">
+      <h2 id="titulo-analisis">Resultados del análisis</h2>
+      <p>Las palabras y letras se cuentan según las reglas indicadas; las menciones solo incluyen los literales completos solicitados.</p>
+      <p id="estado" class="estado" role="status" aria-live="polite" aria-atomic="true">Cargando el texto y preparando el análisis…</p>
+
+      <div class="tabla-contenedor">
+        <table>
+          <caption>Recuentos del texto de Lazarillo de Tormes</caption>
+          <thead>
+            <tr>
+              <th scope="col">Elemento analizado</th>
+              <th scope="col">Recuento</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Número total de palabras</th><td id="palabras">—</td></tr>
+            <tr><th scope="row">Número total de vocales</th><td id="vocales">—</td></tr>
+            <tr><th scope="row">Número total de consonantes</th><td id="consonantes">—</td></tr>
+            <tr><th scope="row">Apariciones de «Lázaro»</th><td id="lazaro">—</td></tr>
+            <tr><th scope="row">Apariciones de «ciego»</th><td id="ciego">—</td></tr>
+            <tr><th scope="row">Apariciones de «clérigo»</th><td id="clerigo">—</td></tr>
+            <tr><th scope="row">Apariciones de «arcipreste»</th><td id="arcipreste">—</td></tr>
+            <tr><th scope="row">Apariciones de «mi mujer»</th><td id="mi-mujer">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fuente">
+    <p>Fuente del texto: Project Gutenberg, eBook n.º 320, basado en la edición de Burgos de 1554.</p>
+  </footer>
+</body>
+</html>
